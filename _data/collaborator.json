@@ -1,22 +1,22 @@
 [
     {
         "name": "Dr. Hasindu Gamaarachchi",
-        "profile_image": "../assets/images/people/hasindu-gamaarachchi.jpg"
+        "profile_image": "../assets/images/people/dummy.png"
     },
     {
         "name": "Dr. Vajira Thambawita",
-        "profile_image": "../assets/images/people/vajira-thambawita.jpg"
+       "profile_image": "../assets/images/people/dummy.png"
     },
     {
         "name": "Dr. Titus Jayarathna",
-        "profile_image": "../assets/images/people/titus-nandakumara.jpg"
+        "profile_image": "../assets/images/people/dummy.png"
     },
     {
         "name": "Nuwan Jaliyagoda",
-        "profile_image": "../assets/images/people/nuwan.jpg"
+       "profile_image": "../assets/images/people/dummy.png"
     },
     {
         "name": "Keshara Weerasinghe",
-        "profile_image": "../assets/images/people/keshara.jpg"
+         "profile_image": "../assets/images/people/dummy.png"
     }
 ]
